@@ -34,8 +34,8 @@ PATUREAU Bastien
 - des choix important
 - inventaire
 ## Charte graphique/ ergonomie
-(Textuel)2 zones, une de texte qui explique la situation de l’évènement et donne les options à taper (taper uniquement le n° de l’option ex : A, B ,C,… ) et la zone où l’on peut écrire.
-(Graphique) 2 zones, une de texte qui explique la situation de l’évènement et une zone avec les options cliquables.
+- (Textuel)2 zones, une de texte qui explique la situation de l’évènement et donne les options à taper (taper uniquement le n° de l’option ex : A, B ,C,… ) et la zone où l’on peut écrire.
+- (Graphique) 2 zones, une de texte qui explique la situation de l’évènement et une zone avec les options cliquables.
 ## Budget
 Fauché ☹
 ## Planification
