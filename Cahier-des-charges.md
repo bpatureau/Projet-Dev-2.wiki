@@ -56,7 +56,7 @@ PATUREAU Bastien
             - objet(s) utile(s) (permettent d'ajouter des choix lors d'évènement)
 
          2 : sauvegarde(s)
-            - classe AVENTURE
+            - instance de classe AVENTURE
             - créée en départ de jeu (unique à chaque partie)
             - crée un fichier qui contient les données de AVENTURE en quittant le programme
 
