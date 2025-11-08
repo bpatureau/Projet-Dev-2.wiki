@@ -45,15 +45,17 @@ PATUREAU Bastien
         4 : personnage
             - unique à chaque partie
             - nom
-            - (caractéristique)
-            - (inventaire)
+            - (caractéristique -> roster de personnage)
+            - inventaire
+
+        4.1 : inventaire 
+            - array / objet
+            - objet(s) utile(s) (permettent d'ajouter des choix lors d'évènement)
 
         5 : interface graphique
             - voir charte graphique
         Secondaire:
-         1 : inventaire 
-            - classe / array
-            - objet(s) utile(s) (permettent d'ajouter des choix lors d'évènement)
+        
 
          2 : sauvegarde(s)
             - instance de classe AVENTURE
@@ -81,4 +83,7 @@ Le projet est prévu sur une période d’un mois, par itérations de chaque wee
 
 ## Prototype (Minimum fonctionnel)
 Minimum 2 évènements avec l’un qui mènent à l’autre, avec des choix variables sur le deuxième évènement en fonction des choix fait lors du premier. Deux mauvaise fin et une bonne résolution.
+
+## UML
+<img width="651" height="546" alt="UML_DEV2 drawio" src="https://github.com/user-attachments/assets/3721ee6b-7940-4d0b-b3a8-eafd39a87be7" />
 
