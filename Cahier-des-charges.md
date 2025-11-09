@@ -27,42 +27,42 @@ PATUREAU Bastien
 -Les joueurs « casual », qui veulent s détendre avec une expérience simple, accessible et intuitive, où ils peuvent faire des choix et voir l’histoire évoluer selon leurs décisions
  
 ## Fonctionnalités attendues
-       Principal:
-	1 : des évènements avec des choix multiples : 
+### Principal:
+1. des évènements avec des choix multiples : 
             - proposition des choix
             - enregistrement de la réponse pour une réutilisation ultérieure
             - pourcentage de chance de réussite par action
             - résolution de l'évènement (fin ou passage à l'évènement suivant)
 
-	2 : passage à un autre évènement :
+2. passage à un autre évènement :
             - départ influencé par les choix enregistrés de l'évènement précédent
             - proposition de choix en conséquence
             
-	3 :  fiche de fin
+3.  fiche de fin
             - affiche la fin
             - ensemble des résultats / action effectuée
 
-        4 : personnage
+4. personnage
             - unique à chaque partie
             - nom
             - (caractéristique -> roster de personnage)
             - inventaire
 
-        4.1 : inventaire 
+- 4.1. inventaire 
             - array / objet
             - objet(s) utile(s) (permettent d'ajouter des choix lors d'évènement)
 
-        5 : interface graphique
+5. interface graphique
             - voir charte graphique
-        Secondaire:
+### Secondaire:
         
 
-         2 : sauvegarde(s)
+1. sauvegarde(s)
             - instance de classe AVENTURE
             - créée en départ de jeu (unique à chaque partie)
             - crée un fichier qui contient les données de AVENTURE en quittant le programme
 
-         3 : roster
+2. roster
             - sélection de personnage avec des caractéristiques de départ différentes
 
 ## Contraintes
