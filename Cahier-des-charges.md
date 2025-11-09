@@ -85,5 +85,4 @@ Le projet est prévu sur une période d’un mois, par itérations de chaque wee
 Minimum 2 évènements avec l’un qui mènent à l’autre, avec des choix variables sur le deuxième évènement en fonction des choix fait lors du premier. Deux mauvaise fin et une bonne résolution.
 
 ## UML
-<img width="651" height="546" alt="UML_DEV2 drawio" src="https://github.com/user-attachments/assets/3721ee6b-7940-4d0b-b3a8-eafd39a87be7" />
-
+<img width="721" height="520" alt="UML_DEV2 drawio (2)" src="https://github.com/user-attachments/assets/3e753eae-5f81-45b0-bb9a-2dc144d42c12" />
