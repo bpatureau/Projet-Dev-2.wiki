@@ -9,9 +9,9 @@ Mr Ludo est une IA de discussions interactive, « Entrepreneur passionné, déve
 Mr. Ludo veut la création d'un jeu narratif basé exclusivement sur du texte. Il aimerait un jeu aux embranchements multiples donnant au joueur une sensation de liberté et de mystère. Ce jeu serait donc un jeu de rôle (RPG) dans lequel le personnage incarné par le joueur rencontrerait événement sur événement pour le mener jusqu'à la fin de l'histoire. De multiples choix doivent être proposés au joueur pour chaque événement afin de garder une sensation de liberté. Un système d'inventaire et de conséquences par rapport aux choix du joueur doit donner l'impression d'un monde vivant.
 
 ## Objectifs client 
--Immerger le joueur dans une histoire ou les choix entraînent des conséquences.
--Jeu accessible (rampe pour personne à mobilité réduite)
--Rendre hommage aux jeux d’aventure classique (ex : ZORK)
+- Immerger le joueur dans une histoire ou les choix entraînent des conséquences.
+- Jeu accessible (rampe pour personne à mobilité réduite)
+- Rendre hommage aux jeux d’aventure classique (ex : ZORK)
 
 ## Intervenants
 Le client est Maxime Ludo
@@ -22,9 +22,9 @@ GROLAUX	Baptiste
 PATUREAU Bastien
 
 ## Cibles
--Les amateurs de jeux d’aventure narratifs, ceux qui aiment s’immerger dans un univers riche sans forcément avoir besoin de graphisme spectaculaires.
--Les fans de jeux textuels classiques qui recherche cette ambiance un peu rétro, où chaque mot compte.
--Les joueurs « casual », qui veulent s détendre avec une expérience simple, accessible et intuitive, où ils peuvent faire des choix et voir l’histoire évoluer selon leurs décisions
+- Les amateurs de jeux d’aventure narratifs, ceux qui aiment s’immerger dans un univers riche sans forcément avoir besoin de graphisme spectaculaires.
+- Les fans de jeux textuels classiques qui recherche cette ambiance un peu rétro, où chaque mot compte.
+- Les joueurs « casual », qui veulent s détendre avec une expérience simple, accessible et intuitive, où ils peuvent faire des choix et voir l’histoire évoluer selon leurs décisions
  
 ## Fonctionnalités attendues
 ### Principal:
@@ -48,15 +48,14 @@ PATUREAU Bastien
             - (caractéristique -> roster de personnage)
             - inventaire
 
-- 4.1. inventaire 
+5. inventaire 
             - array / objet
             - objet(s) utile(s) (permettent d'ajouter des choix lors d'évènement)
 
-5. interface graphique
+6. interface graphique
             - voir charte graphique
 ### Secondaire:
         
-
 1. sauvegarde(s)
             - instance de classe AVENTURE
             - créée en départ de jeu (unique à chaque partie)
@@ -72,8 +71,8 @@ PATUREAU Bastien
 - des choix important
 - inventaire
 ## Charte graphique/ ergonomie
-- (Textuel)2 zones, une de texte qui explique la situation de l’évènement et donne les options à taper (taper uniquement le n° de l’option ex : A, B ,C,… ) et la zone où l’on peut écrire.
-- (Graphique) 2 zones, une de texte qui explique la situation de l’évènement et une zone avec les options cliquables.
+- Textuel: 2 zones, une de texte qui explique la situation de l’évènement et donne les options à taper (taper uniquement le n° de l’option ex : A, B ,C,… ) et la zone où l’on peut écrire.
+- Graphique:  2 zones, une de texte qui explique la situation de l’évènement et une zone avec les options cliquables.
 
 ## Budget
 Fauché ☹
