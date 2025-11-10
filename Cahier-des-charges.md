@@ -28,31 +28,31 @@ PATUREAU Bastien
  
 ## Fonctionnalités attendues
 ### Principal:
-1. des évènements avec des choix multiples : 
+- des évènements avec des choix multiples : 
             - proposition des choix
             - enregistrement de la réponse pour une réutilisation ultérieure
             - pourcentage de chance de réussite par action
             - résolution de l'évènement (fin ou passage à l'évènement suivant)
 
-2. passage à un autre évènement :
+- passage à un autre évènement :
             - départ influencé par les choix enregistrés de l'évènement précédent
             - proposition de choix en conséquence
             
-3.  fiche de fin
+-  fiche de fin
             - affiche la fin
             - ensemble des résultats / action effectuée
 
-4. personnage
+- personnage
             - unique à chaque partie
             - nom
             - (caractéristique -> roster de personnage)
             - inventaire
 
-5. inventaire 
+- inventaire 
             - array / objet
             - objet(s) utile(s) (permettent d'ajouter des choix lors d'évènement)
 
-6. interface graphique
+- interface graphique
             - voir charte graphique
 ### Secondaire:
         
