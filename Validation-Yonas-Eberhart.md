@@ -14,7 +14,7 @@ Eberhart, Yonas
 *Les avez-vous relues, complétées et corrigées ?*  
 *(Contenu et qualité suffisants.)*
 
----
+Aide au brainstorming, presence, participation a la discussion
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
@@ -22,7 +22,7 @@ Eberhart, Yonas
 *À quelles parties du diagramme de classes avez-vous collaboré ?*  
 *(Contenu et qualité suffisants.)*
 
----
+brainstorming pour la structure se l'uml
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
