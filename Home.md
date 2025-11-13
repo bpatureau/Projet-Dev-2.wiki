@@ -13,7 +13,7 @@
 - *Étudiant 4 — Nom à compléter*
 
 ### Sujet du groupe
-> *Décrire brièvement le sujet du projet.*
+Jeu d'aventure textuel
 
 ---
 
