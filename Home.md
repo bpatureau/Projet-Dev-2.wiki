@@ -22,7 +22,7 @@ Jeu d'aventure textuel
 - *[Validation Bastien Patureau](./Validation_Bastien_Patureau)*
 - *[Validation Yonas Eberhart](./Validation_Yonas_Eberhart)*
 - *[Validation Étudiant 3 – Nom](./Validation_Etudiant3.md)*
-- *[Validation Étudiant 4 – Nom](./Validation_Baptiste_Grolaux)*
+- *[Validation Baptiste Grolaux](./Validation_Baptiste_Grolaux)*
 
 ---
 
