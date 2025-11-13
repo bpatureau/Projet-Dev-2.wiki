@@ -104,7 +104,4 @@ Jeu d'aventure textuel
 
 ---
 
-*Dernière mise à jour : [date]*
-
-
-Lien discussion chatbot : 
+*Dernière mise à jour : [13 novembre 2025]*
