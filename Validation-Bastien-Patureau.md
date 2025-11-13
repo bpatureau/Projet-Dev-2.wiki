@@ -13,9 +13,9 @@ Patureau Bastien
 *Quelles parties du cahier des charges avez-vous rédigées ?*  
 
 *Les avez-vous relues, complétées et corrigées ?*  
-
+Oui
 *(Contenu et qualité suffisants.)*
-
+Oui
 
 ---
 
