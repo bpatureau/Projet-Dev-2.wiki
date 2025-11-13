@@ -12,6 +12,7 @@
 ### 1. Séance 1 — Cahier des charges
 
 *Quelles parties du cahier des charges avez-vous rédigées ?*  
+
 on a collaborer
 
 *Les avez-vous relues, complétées et corrigées ?*  
