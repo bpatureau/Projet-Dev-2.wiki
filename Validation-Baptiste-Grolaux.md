@@ -11,16 +11,20 @@
 
 ### 1. Séance 1 — Cahier des charges
 *Quelles parties du cahier des charges avez-vous rédigées ?*  
+on a collaborer
 *Les avez-vous relues, complétées et corrigées ?*  
+oui
 *(Contenu et qualité suffisants.)*
-
+oui
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
 *À quelles parties du diagramme de classes avez-vous collaboré ?*  
+oui
 *(Contenu et qualité suffisants.)*
+oui
 
 ---
 
