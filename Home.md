@@ -8,7 +8,7 @@
 
 ### Membres du groupe
 - *Étudiant 1 — Nom à compléter*  
-- *Étudiant 2 — Nom à compléter*  
+- *Étudiant 2 — Patureau Bastien*  
 - *Étudiant 3 — Nom à compléter*  
 - *Étudiant 4 — Nom à compléter*
 
