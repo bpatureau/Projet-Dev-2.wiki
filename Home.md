@@ -1,4 +1,4 @@
-# Page principale du projet
+[text](url)# Page principale du projet
 
 *Pour chacun des points, expliquer ce que vous avez réalisé et compléter de manière adéquate.*
 
@@ -19,7 +19,7 @@ Jeu d'aventure textuel
 
 ## Validations individuelles
 
-- *[Validation Étudiant 1 – Nom](./Validation_Etudiant1.md)*
+- *[Validation Étudiant 1 – Nom](./Validation_Etudiant1.md)
 - *[Validation Étudiant 2 – Nom](./Validation_Etudiant2.md)*
 - *[Validation Étudiant 3 – Nom](./Validation_Etudiant3.md)*
 - *[Validation Étudiant 4 – Nom](./Validation-Etudiant4.md)*
