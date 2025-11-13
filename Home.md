@@ -7,10 +7,10 @@
 ## Infos
 
 ### Membres du groupe
-- *Étudiant 1 — Nom à compléter*  
-- *Étudiant 2 — Patureau Bastien*  
+- *Étudiant 1 — Patureau Bastien*  
+- *Étudiant 2 — Yonas Eberhart*  
 - *Étudiant 3 — Nom à compléter*  
-- *Étudiant 4 — Nom à compléter*
+- *Étudiant 4 — Baptiste Grolaux*
 
 ### Sujet du groupe
 Jeu d'aventure textuel
