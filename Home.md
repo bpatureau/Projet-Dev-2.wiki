@@ -37,7 +37,7 @@ Jeu d'aventure textuel
 
 #### Fournir le texte de la conversation réalisée avec le chatbot !
 *Intégrer la conversation utilisée pour élaborer le cahier des charges. Il y  un bouton "partager en haut à gauche de la page de chat qui permet de télécharger la conversation.*  
-→ *[Échange avec le bot](./Echange_Bot.md)*
+→ *[Échange avec le bot](https://chatgpt.com/share/6900cb39-9cac-800c-bff3-a357b2438c1c)*
 
 ---
 
@@ -107,4 +107,4 @@ Jeu d'aventure textuel
 *Dernière mise à jour : [date]*
 
 
-Lien discussion chatbot : https://chatgpt.com/share/6900cb39-9cac-800c-bff3-a357b2438c1c
+Lien discussion chatbot : 
