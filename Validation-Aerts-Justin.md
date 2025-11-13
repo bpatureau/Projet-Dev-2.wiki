@@ -1,11 +1,3 @@
-## séance 2
-Finition du cahier des charges et j'ai fait l'UML et un exemple d'évènement
-
-## séance 3
-absent, Discussions sur les potentielles histoires/scénarios pour le programme.
-
-## séance 
-## Commit personnel
 # Validation individuelle
 
 ---
