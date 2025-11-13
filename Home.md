@@ -19,10 +19,10 @@ Jeu d'aventure textuel
 
 ## Validations individuelles
 
-- *[Validation Étudiant 1 – Nom](./Validation Bastien Patureau)
+- *[Validation Étudiant 1 – Nom]('./Validation Bastien Patureau')
 - *[Validation Étudiant 2 – Nom](./Validation_Etudiant2.md)*
 - *[Validation Étudiant 3 – Nom](./Validation_Etudiant3.md)*
-- *[Validation Étudiant 4 – Nom](./Validation_Baptiste_Grolaux.md)*
+- *[Validation Étudiant 4 – Nom](./Validation-Etudiant4.md)*
 
 ---
 
