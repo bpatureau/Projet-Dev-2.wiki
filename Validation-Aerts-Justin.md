@@ -11,24 +11,21 @@ Aerts Justin
 
 ### 1. Séance 1 — Cahier des charges
 *Quelles parties du cahier des charges avez-vous rédigées ?* 
-
- Toutes 
+ Toutes
+ 
 *Les avez-vous relues, complétées et corrigées ?* 
-
  J'ai eu l'aide des autre membre de mon groupe pour la correction du brouillon du cahier des charge.
 
 *(Contenu et qualité suffisants.)*
 Oui
-
-Discutions avec le client maxime Ludo
-Brouillon de cahier des charges
 
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
-*À quelles parties du diagramme de classes avez-vous collaboré ?*  
+*À quelles parties du diagramme de classes avez-vous collaboré ?*
+
 Sur tout l'UML ainsi que la représentation théorique d'un évènement de jeu.
 
 <img width="703" height="504" alt="evenement1 drawio" src="https://github.com/user-attachments/assets/504a999b-e0e2-49ca-a0f5-bded3b8170e2" />
@@ -45,19 +42,23 @@ Oui
 *Principes orienté-objet : définir, instancier et utiliser.*  
 Le sprincipe sont connu et comprit.
 *→ Ajouter le lien GitHub correspondant.*
-Lien wiki dans l'excel
+
+Lien wiki dans l'Excel.
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
 *→ Ajouter le lien GitHub correspondant.*
 
+
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
 *→ Ajouter le lien GitHub correspondant.*
 
+
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 *→ Ajouter le lien GitHub correspondant.*
+
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
