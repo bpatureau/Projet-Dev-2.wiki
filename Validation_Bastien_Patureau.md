@@ -33,7 +33,7 @@ Nous avons également créé le diagramme UML durant des réunions collaborative
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-*→ Ajouter le lien GitHub correspondant.*
+[Commit](https://github.com/bpatureau/Projet-Dev-2/commit/10f6d39af325956cf404d0372151d04b0b087654)
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
