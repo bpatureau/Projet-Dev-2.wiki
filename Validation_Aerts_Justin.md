@@ -48,17 +48,17 @@ Lien wiki dans l'Excel.
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
 *→ Ajouter le lien GitHub correspondant.*
-
+note: Pas encore implémenté
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
 *→ Ajouter le lien GitHub correspondant.*
-
+note : Pas encore implémenté
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 *→ Ajouter le lien GitHub correspondant.*
-
+note : Pas encore implémenté
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
@@ -69,9 +69,8 @@ Lien wiki dans l'Excel.
 - *décorateurs*  
 *→ Ajouter trois liens GitHub correspondant.*
 
+note : Pas encore implémenté
 ---
-
-## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
