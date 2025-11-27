@@ -44,7 +44,9 @@ Jeu d'aventure textuel
 ### 2. Concevoir et modéliser une solution sur base d’un cahier des charges
 
 #### 2.1 Diagrammes de classes
-*(++) Les diagrammes UML sont corrects et répondent au besoin.*
+*(++) Les diagrammes UML
+<img width="721" height="520" alt="UML_DEV2 drawio" src="https://github.com/user-attachments/assets/d145e6ca-8290-4df5-bc77-8252213331f0" />
+ sont corrects et répondent au besoin.*
 
 #### 2.2 EPIC / User stories
 *(+) L’application est découpée en EPIC et User Stories.*
