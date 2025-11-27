@@ -25,7 +25,7 @@ Nous avons également créé le diagramme UML durant des réunions collaborative
 
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
-*→ Ajouter le lien GitHub correspondant.*
+[Commit](https://github.com/bpatureau/Projet-Dev-2/commit/19e38b2fdaba8b0eaaabcd21239999577959c4fc)
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
