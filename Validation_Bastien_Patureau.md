@@ -29,7 +29,7 @@ Nous avons également créé le diagramme UML durant des réunions collaborative
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-*→ Ajouter le lien GitHub correspondant.*
+[Commit](https://github.com/bpatureau/Projet-Dev-2/commit/ace268f7a7c7e29b80bf752e094097b72d79798a)
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
