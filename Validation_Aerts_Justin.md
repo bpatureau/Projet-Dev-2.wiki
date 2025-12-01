@@ -5,11 +5,14 @@ Aerts Justin
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
+
 *Quelles parties du cahier des charges avez-vous rédigées ?* 
- Toutes, avec l'aide des autres membres du groupe.
- 
+
+    Toutes, avec l'aide des autres membres du groupe.
+
 *Les avez-vous relues, complétées et corrigées ?* 
- J'ai eu l'aide des autres membres de mon groupe pour la correction du brouillon du cahier des charge.
+
+    J'ai eu l'aide des autres membres de mon groupe pour la correction du brouillon du cahier des charge.
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
@@ -17,11 +20,17 @@ Aerts Justin
 ### 2. Séance 1 — Diagramme UML
 *À quelles parties du diagramme de classes avez-vous collaboré ?*
 
-Sur tout l'UML ainsi que la représentation théorique d'un évènement de jeu.
+    Sur tout l'UML ainsi que la représentation théorique d'un évènement de jeu.
+    (première image: représentation théorique d'un évènement de jeu, deuxième image: UML)
+
+---
 
 <img width="703" height="504" alt="evenement1 drawio" src="https://github.com/user-attachments/assets/504a999b-e0e2-49ca-a0f5-bded3b8170e2" />
 
+---
+
 <img width="721" height="520" alt="UML_DEV2 drawio (2)" src="https://github.com/user-attachments/assets/4ab2d0de-1a29-4086-a156-34a05b959e74" />
+
 ---
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
