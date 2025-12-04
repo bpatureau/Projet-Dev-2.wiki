@@ -5,7 +5,7 @@
 - *Étudiant 4 — Baptiste Grolaux*
 
 ### Sujet du groupe
-Jeu d'aventure textuel
+Jeu d'aventure textuel avec prise en compte d'action(s) précédente(s).
 
 ---
 
