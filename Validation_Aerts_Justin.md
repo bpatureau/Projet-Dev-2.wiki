@@ -37,17 +37,18 @@ Aerts Justin
 
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
-Les principes sont connu et comprit.
+**Les principes sont connu et comprit.**
 
 [lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/409ebd8ba0eddd65fc94762dacf94b524748e609)
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
 *→ Ajouter le lien GitHub correspondant.*
-note: Pas encore implémenté
+
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*
+
 [lien de commit](https://github.com/bpatureau/Projet-Dev-2/compare/ace268f7a7c7e29b80bf752e094097b72d79798a...07e2ce3c47ca41fe2f08d7f6b64fb493865d5fe5)
 
 ### 6. Séance 2 — Exception
