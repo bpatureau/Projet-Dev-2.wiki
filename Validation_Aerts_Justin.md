@@ -8,7 +8,7 @@ Aerts Justin
 
 *Quelles parties du cahier des charges avez-vous rédigées ?* 
 
-    Toutes, avec l'aide des autres membres du groupe.
+    J'ai créez dans draw.io le diagramme .
 
 *Les avez-vous relues, complétées et corrigées ?* 
 
@@ -79,23 +79,32 @@ Aerts Justin
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
 - *en pratique*
+
 J'ai fait le module hero.py et ses tests unitaire test_hero.py et corrigé inventaire.py.
 J'ai fait les expérimentation pour le GUI.
 Bastien et moi avons fait l'UML ensemble.
+
 - *dans l’organisation*
+
 Au départ, c'est moi qui est pris contact avec tout les membre du groupe, créez un serveur discord pour que l'on puisse s'organiser et travailler ensemble.
 J'ai programmé des réunion en ligne au début du projet pour que l'on puisse se répartir le travail et avoir une vision commune du projet final.
  
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
-- *format de noms de commits* 
+- *format de noms de commit* 
+
 Nous n'avons pas de convention stricte, il faut juste que la description soit clair et synthétique. 
 (ex : déplacement de testglobal.py dans test_unitaire et ajout de test_hero.py)
-- *nombre de commits* 
-20 (Git et pycharm ont des nombre différent)  
+
+- *nombre de commit*
+
+2 (Git et pycharm ont des nombres différent et le projet est toujours en cours)  
+
 - *utilisation de branches*  
+
 Oui, une master, une dev et des branche dev pour chacun, afin d'évitez les conflits 
+
 - *autres éléments pertinents*
 
 ---
@@ -105,9 +114,11 @@ Oui, une master, une dev et des branche dev pour chacun, afin d'évitez les conf
 *Lister et expliquer, avec liens github, les éléments valorisants, par exemple:*  
 - *Quantité de travail exceptionnelle*  
 - *Qualité du travail remarquable*  
-- *Concepts avancés bien utilisés*  
+- *Concepts avancés bien utilisés*
+test unitaire exhaustif:
+lien de commit
 - *Réalisation particulièrement intéressante* → *ajouter lien GitHub*  
-- *Explications claires et structurées*  
+- *Explications claires et structurées*
 - *Description sous forme de User Story*
 
 ### *Exemples supplémentaires possibles :*
@@ -117,7 +128,8 @@ Oui, une master, une dev et des branche dev pour chacun, afin d'évitez les conf
 - *Programmation concurrente*  
 - *Packaging complet d’une application (exécutable autonome)*  
 - *Mise en place d’un système de logs adéquat*  
-- *Workflow collaboratif Git (branches parallèles)*  
+- *Workflow collaboratif Git (branches parallèles)*
+
 - *Automatisation d’étapes DevOps (CI/CD)*  
 - *Pipeline avec GitHub Actions*  
 - *Script automatisant des tâches système*
