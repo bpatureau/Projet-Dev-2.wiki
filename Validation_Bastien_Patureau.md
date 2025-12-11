@@ -18,7 +18,7 @@ Nous avons tous créé le cahier des charges lors de réunion durant lesquelles 
 
 ### 2. Séance 1 — Diagramme UML
 Nous avons également créé le diagramme UML durant des réunions collaboratives pour réunir les idées de chacun.
-
+<img width="721" height="520" alt="Diagramme sans nom drawio" src="https://github.com/user-attachments/assets/7bd28151-ccab-4b57-9f11-3d1a4fccf489" />
 ---
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
