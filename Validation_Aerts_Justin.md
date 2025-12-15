@@ -8,7 +8,7 @@ Aerts Justin
 
 *Quelles parties du cahier des charges avez-vous rédigées ?* 
 
-    J'ai créez dans draw.io le diagramme .
+    J'ai créez seul les diagramme dans draw.io.
 
 *Les avez-vous relues, complétées et corrigées ?* 
 
@@ -22,8 +22,6 @@ Aerts Justin
 
     Sur tout l'UML ainsi que la représentation théorique d'un évènement de jeu.
     (première image: représentation théorique d'un évènement de jeu, deuxième image: UML)
-
----
 
 <img width="703" height="504" alt="evenement1 drawio" src="https://github.com/user-attachments/assets/504a999b-e0e2-49ca-a0f5-bded3b8170e2" />
 
@@ -39,21 +37,24 @@ Aerts Justin
 *Principes orienté objet : définir, instancier et utiliser.*  
 **Les principes sont connu et comprit.**
 
-[lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/409ebd8ba0eddd65fc94762dacf94b524748e609)
+    Ici la classe Hero utilise la classe Inventaire dans son __init__, la fonction creationhero instancie la classe Hero avec un nom.
+[lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/b452b10078db3628de795de0eb2b3b101b6eac07)
 
 ### 4. Séance 2 — @property
-*@property : utilisation des getters et setters.*  
+*@property : utilisation des getters et setters.* 
 
+    @property est utilisé pour mes getter de la classe Hero
 [lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/d4b581628d6ab91f03b13184de0e71ea7d318fda)
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*
 
+    Le dictionnaire nomhero = {} est utilisé dans la création d'instance de la classe Hero
 [lien de commit](https://github.com/bpatureau/Projet-Dev-2/compare/ace268f7a7c7e29b80bf752e094097b72d79798a...07e2ce3c47ca41fe2f08d7f6b64fb493865d5fe5)
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*→ Ajouter le lien GitHub correspondant.*
+
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
@@ -61,15 +62,23 @@ Aerts Justin
 - *filtres et maps*  
 - *fonctions lambda*  
 - *générateurs (hors property)*  
-- *décorateurs*  
-*→ Ajouter trois liens GitHub correspondant.*
 
+
+    1) @property ajouté en getter pour la classe Hero dans hero.py
+[lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/73f41cc8eb32ec539d57c036a888b1dbb6215030)
+
+    2) @patch dans la classe dans test_hero.py, c'est un décorateur qui simule un appel de fonction dans le code
+[lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/d6bebe8c362eef0320f5ce818564ed9a7b43caea)
+
+    3) 
 ---
 
 ### 8. Séance 3 — Spécifications et tests unitaires
-*Deux spécifications bien rédigées.*  
-*Deux tests unitaires pertinents.*  
-
+*Deux spécifications bien rédigées.*
+  
+*Deux tests unitaires pertinents.* 
+ 
+    Le fichier test_hero.py contient 12 test
 [lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/6a340077f41c8a217e380d30d1b9f572f2db331b)
 
 ---
@@ -80,30 +89,30 @@ Aerts Justin
 *Expliquer votre apport dans le projet :*  
 - *en pratique*
 
-J'ai fait le module hero.py et ses tests unitaire test_hero.py et corrigé inventaire.py.
-J'ai fait les expérimentation pour le GUI.
-Bastien et moi avons fait l'UML ensemble.
+    - J'ai fait le module hero.py et ses tests unitaire test_hero.py et corrigé inventaire.py.
+    - J'ai fait les expérimentation pour le GUI.
+    - Bastien et moi avons fait l'UML et le cahier des charges ensemble.
 
 - *dans l’organisation*
 
-Au départ, c'est moi qui est pris contact avec tout les membre du groupe, créez un serveur discord pour que l'on puisse s'organiser et travailler ensemble.
-J'ai programmé des réunion en ligne au début du projet pour que l'on puisse se répartir le travail et avoir une vision commune du projet final.
+    - Au départ, c'est moi qui est pris contact avec tout les membre du groupe, créez un serveur discord pour que l'on puisse s'organiser et travailler ensemble.
+    - J'ai programmé des réunions en ligne au début du projet pour que l'on puisse se répartir le travail et avoir une vision commune du projet final.
  
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
 - *format de noms de commit* 
 
-Nous n'avons pas de convention stricte, il faut juste que la description soit clair et synthétique. 
-(ex : déplacement de testglobal.py dans test_unitaire et ajout de test_hero.py)
+    Nous n'avons pas de convention stricte, il faut juste que la description soit clair et synthétique. 
+    (ex : déplacement de testglobal.py dans test_unitaire et ajout de test_hero.py)
 
 - *nombre de commit*
 
-2 (Git et pycharm ont des nombres différent et le projet est toujours en cours)  
+(Git et pycharm ont des nombres différent et le projet est toujours en cours)  
 
 - *utilisation de branches*  
 
-Oui, une master, une dev et des branche dev pour chacun, afin d'évitez les conflits 
+    Oui, une master qui contient le code final et fonctionnel, une dev qui contient le code à valider et des branche dev pour chacun, afin d'évitez les conflits.
 
 - *autres éléments pertinents*
 
@@ -115,26 +124,30 @@ Oui, une master, une dev et des branche dev pour chacun, afin d'évitez les conf
 - *Quantité de travail exceptionnelle*  
 - *Qualité du travail remarquable*  
 - *Concepts avancés bien utilisés*
+
+    1) Les mock_input (de la librairies pytest) est un objet qui sert à inspecter les appel fait par @patch
+    2) les side_effect est une liste de valeur simulée d'input, dans mon utilisation, au premier appel de patch, la valeur est "z", et au deuxième "a."
+[lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/d6bebe8c362eef0320f5ce818564ed9a7b43caea)
+
+
 test unitaire exhaustif:
 lien de commit
 - *Réalisation particulièrement intéressante* → *ajouter lien GitHub*  
 - *Explications claires et structurées*
 - *Description sous forme de User Story*
 
-### *Exemples supplémentaires possibles :*
+### *Exemples supplémentaires:*
 - *Application communiquant via des sockets*  
-- *Application exploitant une base de données*  
+- *Application exploitant une base de données* 
 - *Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones*  
 - *Programmation concurrente*  
 - *Packaging complet d’une application (exécutable autonome)*  
 - *Mise en place d’un système de logs adéquat*  
 - *Workflow collaboratif Git (branches parallèles)*
 
-- *Automatisation d’étapes DevOps (CI/CD)*  
-- *Pipeline avec GitHub Actions*  
-- *Script automatisant des tâches système*
-- *...*
+
+
 
 ---
 
-*Dernière mise à jour : [11-12-25]*
+*Dernière mise à jour : [15-12-25]*
