@@ -8,7 +8,7 @@ Aerts Justin
 
 *Quelles parties du cahier des charges avez-vous rédigées ?* 
 
-    J'ai créez seul les diagramme dans draw.io.
+    J'ai créez seul les diagrammes dans draw.io et j'ai rédigé la totalité des critères avec Bastien et Yonas en appel vocal et mon écran partagé.
 
 *Les avez-vous relues, complétées et corrigées ?* 
 
@@ -45,6 +45,8 @@ Aerts Justin
 
     @property est utilisé pour mes getter de la classe Hero
 [lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/d4b581628d6ab91f03b13184de0e71ea7d318fda)
+    @get_argent.setter est utilisé pour
+[lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/67f84997c1bf204d61633da442c72a3a80409fe3)
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*
@@ -62,7 +64,6 @@ Aerts Justin
 - *filtres et maps*  
 - *fonctions lambda*  
 - *générateurs (hors property)*  
-
 
     1) @property ajouté en getter pour la classe Hero dans hero.py
 [lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/73f41cc8eb32ec539d57c036a888b1dbb6215030)
