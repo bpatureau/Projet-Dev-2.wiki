@@ -70,7 +70,9 @@ Nous avons également créé le diagramme UML durant des réunions collaborative
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
 - *en pratique*  
+J'ai codé l'entièreté du fichier liste_de_choix ainsi que son fichier de test. J'ai également servie de conseillier aux autres membres du groupe en tant que peronne qui à déja eu le cours l'an dernier.
 - *dans l’organisation*
+J'ai pris en main l'organisation avec la création du git et j'en ai profité pour donner un cours particulier concernant l'utilisation de git car les autres membres du groupe n'étaient pas à l'aise avec l'utilisation de l'outil. J'ai assisté les autres membres du projet quand ils me le demandait tout en évitant de m'imposer.
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
