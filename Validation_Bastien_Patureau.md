@@ -37,13 +37,15 @@ Nous avons également créé le diagramme UML durant des réunions collaborative
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*→ Ajouter le lien GitHub correspondant.*
+[Commit](https://github.com/bpatureau/Projet-Dev-2/commit/03d8e7bef0f140c737efdf74fe3ff64c8dbcc684)
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
 - *expressions régulières*  
 - *filtres et maps*  
+[Commit](https://github.com/bpatureau/Projet-Dev-2/commit/897694bce17bad844a7dbc4fab14b8c641850833)
 - *fonctions lambda*  
+[Commit](https://github.com/bpatureau/Projet-Dev-2/commit/897694bce17bad844a7dbc4fab14b8c641850833)
 - *générateurs (hors property)*  
 - *décorateurs*  
 *→ Ajouter trois liens GitHub correspondant.*
