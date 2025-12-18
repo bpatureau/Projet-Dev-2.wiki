@@ -57,7 +57,7 @@ brainstorming pour la structure se l'uml
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
-*→ Ajouter le lien GitHub correspondant.*
+*→ https://github.com/bpatureau/Projet-Dev-2/commit/df4792d8bb07296f7d25c1b8f1d4017cafe87872*
 
 ---
 
@@ -65,8 +65,8 @@ brainstorming pour la structure se l'uml
 
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
-- *en pratique*  
-- *dans l’organisation*
+- J'ai cree l'inventaire et des tests pour inventaire
+- J'ai aide avec les idees et donne des exemples pour s'inspirer (notament le jeu "Do NOT take this cat home")
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
