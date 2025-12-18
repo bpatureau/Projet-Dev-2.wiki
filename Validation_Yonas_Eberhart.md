@@ -31,7 +31,7 @@ brainstorming pour la structure se l'uml
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-*→ Ajouter le lien GitHub correspondant.*
+*→ 89445326c0e658e2aaa536ce7350aa9ef81d725a*
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
