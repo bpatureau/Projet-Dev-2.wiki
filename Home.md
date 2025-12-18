@@ -63,6 +63,9 @@ Jeu d'aventure textuel avec prise en compte d'action(s) précédente(s).
 #### 3.4 Interface console
 *(+++) Programme Python interactif avec interface en ligne de commande claire et documentée.*
 
+
+<img width="1428" height="877" alt="Capture d’écran du 2025-12-18 13-56-40" src="https://github.com/user-attachments/assets/d51285b6-2709-4c91-91ed-4dc3565bb717" />
+
 #### 3.5 Cohérence
 *(+) Le code correspond aux diagrammes de classes.*
 
