@@ -70,16 +70,23 @@ Nous avons également créé le diagramme UML durant des réunions collaborative
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
 - *en pratique*  
-J'ai codé l'entièreté du fichier liste_de_choix ainsi que son fichier de test. J'ai également servie de conseillier aux autres membres du groupe en tant que peronne qui à déja eu le cours l'an dernier.
+J'ai codé l'entièreté du fichier liste_de_choix ainsi que son fichier de test. J'ai également servi de conseillier aux autres membres du groupe en tant que peronne qui à déja eu le cours l'an dernier.
 - *dans l’organisation*
 J'ai pris en main l'organisation avec la création du git et j'en ai profité pour donner un cours particulier concernant l'utilisation de git car les autres membres du groupe n'étaient pas à l'aise avec l'utilisation de l'outil. J'ai assisté les autres membres du projet quand ils me le demandait tout en évitant de m'imposer.
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
 - *format de noms de commits*  
-- *nombre de commits*  
-- *utilisation de branches*  
-- *autres éléments pertinents*
+Action NomDeFichier Détail
+
+- Nombre de commit
+42 Commits. A noté que j'ai fait la vaste majorité des pull request entre dev et master ce qui gonfle mon nombre de commit.
+
+- *utilisation de branches* 
+Nous avons utilisé Master comme branche pour nos versions jouables, dev comme branche buffer sur laquelle faire tout nos merges et chacun d'entre nous a une branche personnelle à son nom. 
+
+- *autres éléments pertinents
+/
 
 ---
 
