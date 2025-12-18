@@ -42,6 +42,7 @@ Nous avons également créé le diagramme UML durant des réunions collaborative
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
 - *expressions régulières*  
+[Commit](https://github.com/bpatureau/Projet-Dev-2/commit/3f0eebecd4e7838a7bf9989ee3c38ce84e8e10b9)
 - *filtres et maps*  
 [Commit](https://github.com/bpatureau/Projet-Dev-2/commit/897694bce17bad844a7dbc4fab14b8c641850833)
 - *fonctions lambda*  
