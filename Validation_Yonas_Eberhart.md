@@ -57,7 +57,7 @@ brainstorming for the uml structure
 ### 8. Session 3 — Unit specifications and tests
 *Two well-written specifications.*  
 *Two relevant unit tests.*  
-*→ [Add the corresponding GitHub link](https://github.com/bpatureau/Projet-Dev-2/commit/df4792d8bb07296f7d25c1b8f1d4017cafe87872)*
+*→ (https://github.com/bpatureau/Projet-Dev-2/commit/df4792d8bb07296f7d25c1b8f1d4017cafe87872)*
 
 ---
 
