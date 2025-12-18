@@ -104,7 +104,7 @@ Aerts Justin
 *Expliquer votre usage de Git :*  
 - *format de noms de commit* 
 
-    Nous n'avons pas de convention stricte, il faut juste que la description soit clair et synthétique. 
+    Nous n'avons pas de convention stricte, il faut juste que la description soit clair et synthétique. Mais, j'ais essayé de garder un structure qui décrit le nom de ce que j'ajoute et dans quel fichier. 
     (ex : déplacement de testglobal.py dans test_unitaire et ajout de test_hero.py)
 
 - *nombre de commit*
@@ -113,7 +113,7 @@ Aerts Justin
 
 - *utilisation de branches*  
 
-    Oui, une master qui contient le code final et fonctionnel, une dev qui contient le code à valider et des branche dev pour chacun, afin d'évitez les conflits.
+    Oui, une master qui contient le code final et fonctionnel et qui demande un pull request avec approbation du groupe, une dev qui contient le code à valider et des branches dev pour chacun, afin d'évitez les conflits.
 
 - *autres éléments pertinents*
 
@@ -145,10 +145,6 @@ lien de commit
 - *Packaging complet d’une application (exécutable autonome)*  
 - *Mise en place d’un système de logs adéquat*  
 - *Workflow collaboratif Git (branches parallèles)*
-
-
-
-
 ---
 
 *Dernière mise à jour : [15-12-25]*
