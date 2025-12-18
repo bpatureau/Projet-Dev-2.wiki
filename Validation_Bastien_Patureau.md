@@ -10,7 +10,7 @@ Patureau Bastien
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
-Nous avons tous créé le cahier des charges lors de réunion durant lesquelles chacun à partager ses idées.
+Nous avons tous créé le cahier des charges lors de réunion durant lesquelles chacun à partager ses idées. Je me suis chargé de la discussion avec le chatbot tout en écoutant le reste de mon groupe qui était dans un salon vocal avec moi. Nous nous sommes basé dessus pour faire le cahier des charges.
 
 ---
 
