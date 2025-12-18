@@ -66,7 +66,7 @@ brainstorming pour la structure se l'uml
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
 - J'ai cree l'inventaire et des tests pour inventaire
-- J'ai aide avec les idees et donne des exemples pour s'inspirer (notament le jeu "Do NOT take this cat home")
+- J'ai aide avec les idees et donne des exemples pour s'inspirer (par exemple, le jeu "Do NOT take this cat home")
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
