@@ -77,13 +77,16 @@ J'ai pris en main l'organisation avec la création du git et j'en ai profité po
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
 - *format de noms de commits*  
-Action NomDeFichier Détail
 
-- Nombre de commit
-42 Commits. A noté que j'ai fait la vaste majorité des pull request entre dev et master ce qui gonfle mon nombre de commit.
+`Action NomDeFichier Détail`
+
+- *Nombre de commit*
+
+J'ai 42 Commits au total. A noté que j'ai fait la vaste majorité des pull request entre dev et master ce qui gonfle mon nombre de commit.
 
 - *utilisation de branches* 
-Nous avons utilisé Master comme branche pour nos versions jouables, dev comme branche buffer sur laquelle faire tout nos merges et chacun d'entre nous a une branche personnelle à son nom. 
+
+Nous avons utilisé Master comme branche pour nos versions jouables, dev comme branche buffer sur laquelle faire tous nos merges et chacun d'entre nous a une branche personnelle à son nom. 
 
 - *autres éléments pertinents
 /
