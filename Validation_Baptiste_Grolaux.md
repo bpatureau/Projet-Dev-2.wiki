@@ -34,8 +34,6 @@ oui
 
 *(Contenu et qualité suffisants.)*
 
-oui
-
 ---
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
@@ -46,7 +44,7 @@ oui
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-*→ Ajouter le lien GitHub correspondant.*
+[*→ lien du commit.*](https://github.com/bpatureau/Projet-Dev-2/commit/0675e443450596ca16c2d2f154165b06b06ca4da)
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
@@ -54,7 +52,8 @@ oui
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*→ Ajouter le lien GitHub correspondant.*
+[*→ Ajouter le lien GitHub correspondant.*
+](https://github.com/bpatureau/Projet-Dev-2/commit/c29d2395ad2121995855b792761f7505d96f67f4)
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
@@ -63,7 +62,7 @@ oui
 - *fonctions lambda*  
 - *générateurs (hors property)*  
 - *décorateurs*  
-*→ Ajouter trois liens GitHub correspondant.*
+[*→ lien GitHub correspondant.*](https://github.com/bpatureau/Projet-Dev-2/commit/6e07a03427a071a86dfc11f1de5bbb1ee68c280f)
 
 ---
 
@@ -72,7 +71,9 @@ oui
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
-*→ Ajouter le lien GitHub correspondant.*
+
+
+[*→ lien GitHub correspondant.*](https://github.com/bpatureau/Projet-Dev-2/commit/c9a23e3ed82ebe83029d41b6dca8528b5b163e9b)
 
 ---
 
