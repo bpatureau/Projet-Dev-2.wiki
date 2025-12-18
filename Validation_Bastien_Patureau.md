@@ -56,12 +56,13 @@ Nous avons également créé le diagramme UML durant des réunions collaborative
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
-*Deux spécifications bien rédigées.*  
-*Deux tests unitaires pertinents.*  
-Test init de la classe Liste_de_choix
+
+#### Test init de la classe Liste_de_choix
 [Commit](https://github.com/bpatureau/Projet-Dev-2/commit/c04346f3c6834e480fcdeb6f11b87546b1c0cb12)
-Test méthode ajouterProposition dans liste_de_choix 
+
+#### Test méthode ajouterProposition dans liste_de_choix 
 [Commit](https://github.com/bpatureau/Projet-Dev-2/commit/d5e622fee32c416aed2cff3696bd719bc9c64324)
+
 ---
 
 ## Comprendre et participer à l’organisation d’un projet informatique
