@@ -64,6 +64,7 @@ Aerts Justin
 - *filtres et maps*  
 - *fonctions lambda*  
 - *générateurs (hors property)*  
+- *décorateurs*
 
     1) @property ajouté en getter pour la classe Hero dans hero.py
 [lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/73f41cc8eb32ec539d57c036a888b1dbb6215030)
