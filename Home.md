@@ -82,6 +82,8 @@ Jeu d'aventure textuel avec prise en compte d'action(s) précédente(s).
 #### 4.1 Testing
 *(++) Tests réalisés, politique de tests et code coverage.*
 
+##### Test Coverage
+<img width="407" height="180" alt="Capture d’écran du 2025-12-18 11-44-29" src="https://github.com/user-attachments/assets/69c17495-7aa4-4922-8e2b-9fb098ce68e9" />
 ---
 
 ### 5. Comprendre et participer à l’organisation d’un projet informatique
@@ -100,3 +102,4 @@ Jeu d'aventure textuel avec prise en compte d'action(s) précédente(s).
 ---
 
 *Dernière mise à jour : [13 novembre 2025]*
+
