@@ -89,7 +89,8 @@ Diagrame UML final:
 *(++) Tests réalisés, politique de tests et code coverage.*
 
 ##### Test Coverage (pytest test_unitaire/ --cov=classes --cov-report=term)
-<img width="407" height="180" alt="Capture d’écran du 2025-12-18 11-44-29" src="https://github.com/user-attachments/assets/69c17495-7aa4-4922-8e2b-9fb098ce68e9" />
+<img width="572" height="269" alt="image" src="https://github.com/user-attachments/assets/9321da6b-1b0f-4e6b-9a0c-cb2bdd371de9" />
+
 ---
 
 ### 5. Comprendre et participer à l’organisation d’un projet informatique
