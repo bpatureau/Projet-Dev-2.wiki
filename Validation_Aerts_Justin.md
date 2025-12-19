@@ -30,6 +30,9 @@ Aerts Justin
 <img width="721" height="520" alt="UML_DEV2 drawio (2)" src="https://github.com/user-attachments/assets/4ab2d0de-1a29-4086-a156-34a05b959e74" />
 
 ---
+UML correspondant au projet final:
+
+<img width="731" height="992" alt="UMLfinal drawio" src="https://github.com/user-attachments/assets/c0171b41-8e2f-4543-82b4-f1d7d50f5d6b" />
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
@@ -72,12 +75,13 @@ Aerts Justin
     2) @patch dans la classe dans test_hero.py, c'est un décorateur qui simule un appel de fonction dans le code
 [lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/d6bebe8c362eef0320f5ce818564ed9a7b43caea)
 
-    3) 
+    3)
 ---
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*
-  
+    - PRE POST de __init__ de hero.py ligne 43-70: [lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/e8f42766c5aa548b6a1ca8dae26eec59173a6a72)
+    - PREPOST de modif_competance de hero.py ligne 104-119: [lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/e8f42766c5aa548b6a1ca8dae26eec59173a6a72)
 *Deux tests unitaires pertinents.* 
  
     Le fichier test_hero.py contient 12 test
@@ -148,4 +152,4 @@ lien de commit
 - *Workflow collaboratif Git (branches parallèles)*
 ---
 
-*Dernière mise à jour : [15-12-25]*
+*Dernière mise à jour : [19-12-25]*
