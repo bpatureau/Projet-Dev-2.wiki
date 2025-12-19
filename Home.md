@@ -108,5 +108,5 @@ Diagrame UML final:
 
 ---
 
-*Dernière mise à jour : [13 novembre 2025]*
+*Dernière mise à jour : [19 décembre 2025]*
 
