@@ -40,6 +40,9 @@ Jeu d'aventure textuel avec prise en compte d'action(s) précédente(s).
 
 <img width="721" height="520" alt="UML_DEV2 drawio" src="https://github.com/user-attachments/assets/d145e6ca-8290-4df5-bc77-8252213331f0" />
 
+Diagrame UML final:
+
+<img width="731" height="992" alt="UMLfinal drawio" src="https://github.com/user-attachments/assets/c0171b41-8e2f-4543-82b4-f1d7d50f5d6b" />
 
 #### 2.2 EPIC / User stories
 *(+) L’application est découpée en EPIC et User Stories.*
