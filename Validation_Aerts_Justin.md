@@ -118,8 +118,6 @@ UML correspondant au projet final:
     - J'ai programmé des réunions en ligne au début du projet pour que l'on puisse se répartir le travail
       et avoir une vision commune du projet final.
  
-<img width="1441" height="943" alt="image" src="https://github.com/user-attachments/assets/7bbe743e-96c0-400f-b52b-c3332a54fc7f" />
-
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
 - *format de noms de commit* 
@@ -130,18 +128,19 @@ UML correspondant au projet final:
 
 - *nombre de commit*
 
-    Mon pseudonyme est Caribouspatial, le nbr de commit comptabilisé sur le master est de 63, 
-    Pycharm me comptabilise sans compter les Merge 71 commit et 77 en comptant les Merge
+    Mon pseudonyme GitHub est Caribouspatial et le nbr de commit comptabilisé sur le master est de 63.
+    Pycharm me comptabilise sans compter les Merge 71 commit et 77 en comptant les Merge.
+    La raison de cette différence, selon moi, est que Pycharm compte les commit sur toute les branches et GitHub compte uniquement sur la branche master.
 
 https://github.com/bpatureau/Projet-Dev-2/graphs/contributors 
 
 - *utilisation de branches*  
 
     Une master qui contient le code final et fonctionnel et qui demande un pull request avec approbation du groupe,
-    une dev qui contient le code à valider et des branches dev pour chacun, afin d'évitez les conflits.
+    une dev qui contient le code à valider mit en commun pour tous et des branches dev pour chacun.
 
 - *autres éléments pertinents*
-
+    Les Merge de Baptiste et Yonas ont du être fait par Bastien et moi , pour que leur travail soit implémenté dans la branche dev.
 ---
 
 ## Bonus
@@ -152,11 +151,16 @@ https://github.com/bpatureau/Projet-Dev-2/graphs/contributors
     Les deux seules personne ayant travaillé de manière conséquente sur le travail sont Bastien et moi, voir les contributeurs:
     https://github.com/bpatureau/Projet-Dev-2/graphs/contributors 
 
-- *Qualité du travail remarquable*  
+- *Qualité du travail remarquable*
+    
+    Le test unitaire test_hero.py est le test unitaire le plus complet du projet et utilise des décorateurs avancé.
+
+    [lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/d6bebe8c362eef0320f5ce818564ed9a7b43caea)
+  
 - *Concepts avancés bien utilisés*
 
     1) Les mock_input (de la librairies pytest) est un objet qui sert à inspecter les appel fait par @patch
-    2) les side_effect est une liste de valeur simulée d'input, dans mon utilisation, au premier appel de patch, la valeur est "z", et au deuxième "a."
+    2) Les side_effect est une liste de valeurs simulée d'input, dans mon utilisation, au premier appel de patch, la valeur est "5", et au deuxième "1."
 
 [lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/d6bebe8c362eef0320f5ce818564ed9a7b43caea)
 
@@ -175,7 +179,8 @@ test unitaire exhaustif:
 ### *Exemples supplémentaires:*
 - *Application communiquant via des sockets*  
 - *Application exploitant une base de données*
-    Il n'y a pas de DB, mais des fichiers JSON qui contiennent des aventures pré faites
+
+    Il n'y a pas de DB, mais des fichiers JSON qui contiennent des aventures pré faites.
  
 - *Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones*  
 - *Programmation concurrente*  
