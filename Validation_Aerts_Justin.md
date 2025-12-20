@@ -12,7 +12,7 @@ Aerts Justin
 
 *Les avez-vous relues, complétées et corrigées ?* 
 
-    J'ai eu l'aide des autres membres de mon groupe pour la correction du brouillon du cahier des charge et ai revus la discussions avec le chatbot/v-client.
+    J'ai eu l'aide des autres membres de mon groupe pour la correction du brouillon du cahier des charge et ai revus la discussions avec le chatbot/client.
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
