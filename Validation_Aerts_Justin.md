@@ -55,12 +55,11 @@ UML correspondant au projet final:
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*
 
-    Le dictionnaire nomhero = {} stocke l'instance de Hero sous le nom du hero choisis, ligne 5 et 24
+    Le dictionnaire nomhero = {} stocke l'instance de Hero sous le nom du hero choisis, ligne 5 et 24 : 
 [lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/67f84997c1bf204d61633da442c72a3a80409fe3)
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
@@ -70,25 +69,31 @@ UML correspondant au projet final:
 - *générateurs (hors property)*  
 - *décorateurs*
 
-    1) @property ajouté en getter pour la classe Hero dans hero.py
+    1) @property ajouté en getter pour la classe Hero dans hero.py, ligne 50, 53, 59 :
 [lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/73f41cc8eb32ec539d57c036a888b1dbb6215030)
 
-    2) @patch dans la classe dans test_hero.py, c'est un décorateur qui simule un appel de fonction dans le code
+    2) @patch dans la classe dans test_hero.py, c'est un décorateur qui simule un appel de fonction dans le code, ligne 47, 52, 57 et 62 :
 [lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/d6bebe8c362eef0320f5ce818564ed9a7b43caea)
 
-    3) regex de la librairies re sert a vérifier l'intégrité d'un string
-lien de commit
+    3) regex de la librairies re sert a vérifier l'intégrité d'un string, ligne 2 et 11 à 14 de hero.py :
+[lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/b0de8fdb8a3043efdb5b622d357eef640193ba26)
 ---
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*
-    - PRE POST de __init__ de hero.py ligne 43-70: 
-[lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/e8f42766c5aa548b6a1ca8dae26eec59173a6a72)
-    - PREPOST de modif_competance de hero.py ligne 104-119: 
+
+    - PRE POST de __init__ de hero.py ligne 43-70:
+ 
 [lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/e8f42766c5aa548b6a1ca8dae26eec59173a6a72)
 
-*Deux tests unitaires pertinents.* 
-    Le fichier test_hero.py contient 12 test et a un code coverage de 74%
+    - PREPOST de modif_competance de hero.py ligne 104-119:
+ 
+[lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/e8f42766c5aa548b6a1ca8dae26eec59173a6a72)
+
+*Deux tests unitaires pertinents.*
+ 
+    Le fichier test_hero.py contient 12 test et a un code coverage de 73%
+
 [lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/6a340077f41c8a217e380d30d1b9f572f2db331b)
 
 ---
@@ -99,15 +104,21 @@ lien de commit
 *Expliquer votre apport dans le projet :*  
 - *en pratique*
 
-    - J'ai fait le module hero.py et ses tests unitaire test_hero.py et corrigé inventaire.py.
-    - J'ai fait quelque test 
+    - J'ai fait le module hero.py, ses tests unitaire test_hero.py et corrigé inventaire.py.
+    - J'ai fait quelques test non concluant sur le GUI
+    - J'ai corrigé certain appel d'attributs dans aventure et main, ainsi que renommé l'ensemble des get_or_ (et code affilié)
+      en get_argent dans l'ensemble des fichier JSON
     - Bastien et moi avons fait les deux versions UML et le cahier des charges ensemble.
 
 - *dans l’organisation*
 
-    - Au départ, c'est moi qui est pris contact avec tout les membres du groupe, créez un serveur discord pour que l'on puisse s'organiser et travailler ensemble.
-    - J'ai programmé des réunions en ligne au début du projet pour que l'on puisse se répartir le travail et avoir une vision commune du projet final.
+    - Au départ, c'est moi qui est pris contact avec tout les membres du groupe,
+      créez un serveur discord pour que l'on puisse s'organiser et travailler ensemble.
+
+    - J'ai programmé des réunions en ligne au début du projet pour que l'on puisse se répartir le travail
+      et avoir une vision commune du projet final.
  
+<img width="1441" height="943" alt="image" src="https://github.com/user-attachments/assets/7bbe743e-96c0-400f-b52b-c3332a54fc7f" />
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
@@ -126,16 +137,18 @@ https://github.com/bpatureau/Projet-Dev-2/graphs/contributors
 
 - *utilisation de branches*  
 
-    Oui, une master qui contient le code final et fonctionnel et qui demande un pull request avec approbation du groupe, une dev qui contient le code à valider et des branches dev pour chacun, afin d'évitez les conflits.
+    Une master qui contient le code final et fonctionnel et qui demande un pull request avec approbation du groupe,
+    une dev qui contient le code à valider et des branches dev pour chacun, afin d'évitez les conflits.
 
 - *autres éléments pertinents*
-    - utilisation de l'IAG : J'ai utilisé l'IAG claude.ai pour l'orthographe dans ma validation.
+
 ---
 
 ## Bonus
 
 *Lister et expliquer, avec liens github, les éléments valorisants, par exemple:*  
-- *Quantité de travail exceptionnelle* 
+- *Quantité de travail exceptionnelle*
+ 
     Les deux seules personne ayant travaillé de manière conséquente sur le travail sont Bastien et moi, voir les contributeurs:
     https://github.com/bpatureau/Projet-Dev-2/graphs/contributors 
 
@@ -144,23 +157,34 @@ https://github.com/bpatureau/Projet-Dev-2/graphs/contributors
 
     1) Les mock_input (de la librairies pytest) est un objet qui sert à inspecter les appel fait par @patch
     2) les side_effect est une liste de valeur simulée d'input, dans mon utilisation, au premier appel de patch, la valeur est "z", et au deuxième "a."
+
 [lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/d6bebe8c362eef0320f5ce818564ed9a7b43caea)
 
 
 test unitaire exhaustif:
-lien de commit
+
+    code coverage de test_hero.py est de 73 % :
+    commande utilisée :  pytest script/test_unitaire --cov=classes --cov-report=term
+
+<img width="631" height="270" alt="image" src="https://github.com/user-attachments/assets/5020df71-d534-43a8-8304-0d0006b2170f" />
+
 - *Réalisation particulièrement intéressante* → *ajouter lien GitHub*  
 - *Explications claires et structurées*
 - *Description sous forme de User Story*
 
 ### *Exemples supplémentaires:*
 - *Application communiquant via des sockets*  
-- *Application exploitant une base de données* 
+- *Application exploitant une base de données*
+    Il n'y a pas de DB, mais des fichiers JSON qui contiennent des aventures pré faites
+ 
 - *Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones*  
 - *Programmation concurrente*  
 - *Packaging complet d’une application (exécutable autonome)*  
 - *Mise en place d’un système de logs adéquat*  
 - *Workflow collaboratif Git (branches parallèles)*
+
+    J'ai du réécrire certain chemin et appel d'attributs suite à une mise en commun,
+    notamment le passage du nom de l'attribut de or (mot réservé) à argent.
 ---
 
-*Dernière mise à jour : [19-12-25]*
+*Dernière mise à jour : [20 décembre 2025]*
