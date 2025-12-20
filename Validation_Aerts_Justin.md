@@ -8,11 +8,13 @@ Aerts Justin
 
 *Quelles parties du cahier des charges avez-vous rédigées ?* 
 
-    J'ai créer seul les diagrammes dans draw.io et ai rédigé la totalité des critères avec Bastien et Yonas en appel vocal et mon écran partagé, les discutions avec le chatbot/client on été faites par Bastien.
+    J'ai créé les diagrammes dans draw.io et j'ai rédigé la totalité des critères avec mon équipe en appel vocal pour recueillir leur avis.
+    Les discutions avec le chatbot/client on été faites par Bastien.
 
 *Les avez-vous relues, complétées et corrigées ?* 
 
-    J'ai eu l'aide des autres membres de mon groupe pour la correction du brouillon du cahier des charge et ai revus la discussions avec le chatbot/client.
+    J'ai eu l'aide des autres membres de mon groupe pour la correction du brouillon du cahier des charges et
+    J'ai revus la discussions avec le chatbot/client.
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
@@ -153,7 +155,7 @@ https://github.com/bpatureau/Projet-Dev-2/graphs/contributors
 
 - *Qualité du travail remarquable*
     
-    Le test unitaire test_hero.py est le test unitaire le plus complet du projet et utilise des décorateurs avancé.
+    Le test unitaire test_hero.py est le test unitaire le plus complet du projet et utilise à bon escient des décorateurs avancé.
 
     [lien de commit](https://github.com/bpatureau/Projet-Dev-2/commit/d6bebe8c362eef0320f5ce818564ed9a7b43caea)
   
