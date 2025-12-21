@@ -29,7 +29,7 @@ J'ai assiste au brainstorming pour la structure se l'uml en salle vocale avec le
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*
 
-
+code:
 
 class Inventaire:
 
