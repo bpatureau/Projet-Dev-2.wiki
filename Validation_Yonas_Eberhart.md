@@ -21,7 +21,8 @@ Aide au brainstorming, presence, participation a la discussion
 *À quelles parties du diagramme de classes avez-vous collaboré ?*  
 *(Contenu et qualité suffisants.)*
 
-brainstorming pour la structure se l'uml
+J'ai assiste au brainstorming pour la structure se l'uml en salle vocale avec le groupe
+<img width="721" height="520" alt="image" src="https://github.com/user-attachments/assets/5f777076-1086-4b4a-8487-5d70cb56bb42" />
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
