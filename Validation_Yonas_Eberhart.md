@@ -31,13 +31,13 @@ J'ai assiste au brainstorming pour la structure se l'uml en salle vocale avec le
 
 code:
 
-class Inventaire:
+    class Inventaire:
 
-    def __init__(self):
+        def __init__(self):
 
-        self._argent = 0
+            self._argent = 0
 
-        self.objets = []
+            self.objets = []
 
 
 ### 4. Séance 2 — @property
