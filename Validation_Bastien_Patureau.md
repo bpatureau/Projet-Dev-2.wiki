@@ -168,4 +168,4 @@ Nous avons utilisé Master comme branche pour nos versions jouables, dev comme b
 
 ---
 
-*Dernière mise à jour : [date]*
+*Dernière mise à jour : [21/12/2025 10:40]*
