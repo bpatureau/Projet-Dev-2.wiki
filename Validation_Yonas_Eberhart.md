@@ -86,7 +86,9 @@ code:
 - *utilisation de branches*  
 - *autres éléments pertinents*
 
----
+Même si les noms de commits ne sont pas nécessairement formels, pour ceux qui apportent des changements j'ai utilisé un nom qui sert de petit descriptif pour ce qui a été change ou ajouté dans le commit.
+La classe Inventaire n’avait par sa nature pas énormément de fonctionnalités donc il n’y a pas beaucoup de commits par mois, mais j’ai typiquement fait un commit quand j’avait un bout de code de fait.
+J’avais ma branche sur laquelle j’ai travaillé. Et j’ai fini par comprendre plus tard que j’aurais du faire des merges quand j’ai quelque chose qui fonctionne.
 
 ## Bonus
 
