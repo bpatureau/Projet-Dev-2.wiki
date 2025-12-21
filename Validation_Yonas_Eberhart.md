@@ -27,11 +27,17 @@ J'ai assiste au brainstorming pour la structure se l'uml en salle vocale avec le
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Base OO
-*Principes orienté-objet : définir, instancier et utiliser.*  
+*Principes orienté-objet : définir, instancier et utiliser.*
+
+
 class Inventaire:
+
     def __init__(self):
+
         self._argent = 0
+
         self.objets = []
+
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
