@@ -32,6 +32,7 @@ J'ai assiste au brainstorming pour la structure se l'uml en salle vocale avec le
 
 
 class Inventaire:
+
     def __init__(self):
 
         self._argent = 0
