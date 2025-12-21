@@ -18,6 +18,8 @@ Nous avons tous créé le cahier des charges lors de réunion durant lesquelles 
 
 ### 2. Séance 1 — Diagramme UML
 Nous avons également créé le diagramme UML durant des réunions collaboratives pour réunir les idées de chacun.
+
+
 <img width="721" height="520" alt="Diagramme sans nom drawio" src="https://github.com/user-attachments/assets/7bd28151-ccab-4b57-9f11-3d1a4fccf489" />
 ---
 
@@ -37,7 +39,7 @@ Nous avons également créé le diagramme UML durant des réunions collaborative
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-[Commit](https://github.com/bpatureau/Projet-Dev-2/commit/03d8e7bef0f140c737efdf74fe3ff64c8dbcc684)
+[Commit](https://github.com/bpatureau/Projet-Dev-2/commit/d6143a22dc9d589ded5b3038752727f2af387262)
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
@@ -58,10 +60,55 @@ Nous avons également créé le diagramme UML durant des réunions collaborative
 ### 8. Séance 3 — Spécifications et tests unitaires
 
 #### Test init de la classe Liste_de_choix
-[Commit](https://github.com/bpatureau/Projet-Dev-2/commit/c04346f3c6834e480fcdeb6f11b87546b1c0cb12)
 
-#### Test méthode ajouterProposition dans liste_de_choix 
-[Commit](https://github.com/bpatureau/Projet-Dev-2/commit/d5e622fee32c416aed2cff3696bd719bc9c64324)
+# Tableau des situations de test - ListeDeChoix
+
+## Méthode: `__init__(id_node, description)`
+
+[Commit du test](https://github.com/bpatureau/Projet-Dev-2/commit/c04346f3c6834e480fcdeb6f11b87546b1c0cb12)
+[Commit pre/post](https://github.com/bpatureau/Projet-Dev-2/commit/6c333f23a4a4d15acad1c710519a19c6688f8dec)
+
+| # | Situation de test | Valeur(s) d'entrée | Valeur(s) de sortie / Résultat attendu |
+|---|-------------------|--------------------|-----------------------------------------|
+| 1 | Création valide | `id_node="debut"`<br>`description="Vous êtes à l'entrée"` | **Objet créé avec :**<br>- `node.id = "debut"`<br>- `node.propositions = []`<br>- Description accessible |
+| 2 | ID vide | `id_node=""`<br>`description="Test"` | **Exception levée :**<br>`ValueError("L'id_node ne peut pas être vide")` |
+| 3 | ID avec espaces | `id_node="node avec espaces"`<br>`description="Test"` | **Exception levée :**<br>`ValueError("...espaces...")` |
+| 4 | ID avec quote simple | `id_node="node'test"`<br>`description="Test"` | **Exception levée :**<br>`ValueError("...quotes...")` |
+| 5 | ID avec quote double | `id_node='node"test'`<br>`description="Test"` | **Exception levée :**<br>`ValueError("...quotes...")` |
+| 6 | ID avec backslash | `id_node="node\\test"`<br>`description="Test"` | **Exception levée :**<br>`ValueError("...backslashes...")` |
+| 7 | Description non-string | `id_node="test"`<br>`description=123` | **Exception levée :**<br>`TypeError("...chaîne de caractères...")` |
+| 8 | ID avec tiret (valide) | `id_node="node-1"`<br>`description="Test"` | **Objet créé avec :**<br>- `node.id = "node-1"`<br>- Pas d'exception |
+| 9 | ID avec underscore (valide) | `id_node="node_2"`<br>`description="Test"` | **Objet créé avec :**<br>- `node.id = "node_2"`<br>- Pas d'exception |
+| 10 | ID alphanumérique (valide) | `id_node="Node123"`<br>`description="Test"` | **Objet créé avec :**<br>- `node.id = "Node123"`<br>- Pas d'exception |
+
+---
+
+## Méthode 2 : `_verifier_prerequis(prerequis, hero, affinites)`
+
+[Commit du test](https://github.com/bpatureau/Projet-Dev-2/commit/d5e622fee32c416aed2cff3696bd719bc9c64324)
+[Commit pre/post](https://github.com/bpatureau/Projet-Dev-2/commit/6c333f23a4a4d15acad1c710519a19c6688f8dec)
+
+| # | Situation de test | Valeur(s) d'entrée | Valeur(s) de sortie / Résultat attendu |
+|---|-------------------|--------------------|-----------------------------------------|
+| 1 | Sans prérequis | `prerequis=None`<br>`hero=HeroTest()`<br>`affinites={}` | **Retour :**<br>`True` |
+| 2 | Objet présent dans inventaire | `prerequis={"objet": "épée"}`<br>`hero=HeroTest(objets=["épée"])`<br>`affinites={}` | **Retour :**<br>`True` |
+| 3 | Objet absent de l'inventaire | `prerequis={"objet": "bouclier"}`<br>`hero=HeroTest(objets=["épée"])`<br>`affinites={}` | **Retour :**<br>`False` |
+| 4 | Caractéristique suffisante | `prerequis={"caracteristique": "force", "valeur_min": 10}`<br>`hero=HeroTest(caracteristiques={"force": 15})`<br>`affinites={}` | **Retour :**<br>`True` |
+| 5 | Caractéristique insuffisante | `prerequis={"caracteristique": "force", "valeur_min": 20}`<br>`hero=HeroTest(caracteristiques={"force": 10})`<br>`affinites={}` | **Retour :**<br>`False` |
+| 6 | Caractéristique exactement au minimum | `prerequis={"caracteristique": "force", "valeur_min": 15}`<br>`hero=HeroTest(caracteristiques={"force": 15})`<br>`affinites={}` | **Retour :**<br>`True` |
+| 7 | Caractéristique inexistante | `prerequis={"caracteristique": "agilite", "valeur_min": 5}`<br>`hero=HeroTest(caracteristiques={"force": 10})`<br>`affinites={}` | **Retour :**<br>`False`<br>(considérée comme 0) |
+| 8 | Or suffisant | `prerequis={"or_min": 100}`<br>`hero=HeroTest(or_=500)`<br>`affinites={}` | **Retour :**<br>`True` |
+| 9 | Or insuffisant | `prerequis={"or_min": 100}`<br>`hero=HeroTest(or_=50)`<br>`affinites={}` | **Retour :**<br>`False` |
+| 10 | Or exactement au minimum | `prerequis={"or_min": 100}`<br>`hero=HeroTest(or_=100)`<br>`affinites={}` | **Retour :**<br>`True` |
+| 11 | Affinité suffisante | `prerequis={"pnj": "marchand", "affinite_min": 50}`<br>`hero=HeroTest()`<br>`affinites={"marchand": 60}` | **Retour :**<br>`True` |
+| 12 | Affinité insuffisante | `prerequis={"pnj": "roi", "affinite_min": 50}`<br>`hero=HeroTest()`<br>`affinites={"roi": 10}` | **Retour :**<br>`False` |
+| 13 | PNJ inexistant dans affinités | `prerequis={"pnj": "dragon", "affinite_min": 10}`<br>`hero=HeroTest()`<br>`affinites={"garde": 30}` | **Retour :**<br>`False`<br>(considérée comme 0) |
+| 14 | Tous prérequis remplis (multiples) | `prerequis={"objet": "épée", "caracteristique": "force", "valeur_min": 15, "or_min": 100}`<br>`hero=HeroTest(objets=["épée"], or_=500, caracteristiques={"force": 20})`<br>`affinites={}` | **Retour :**<br>`True` |
+| 15 | Un prérequis manquant (multiples) | `prerequis={"objet": "épée", "or_min": 200}`<br>`hero=HeroTest(objets=["épée"], or_=50)`<br>`affinites={}` | **Retour :**<br>`False`<br>(or insuffisant) |
+| 16 | Prérequis non-dict (string) | `prerequis="pas un dict"`<br>`hero=HeroTest()`<br>`affinites={}` | **Exception levée :**<br>`PrerequisInvalideError("...dictionnaire")` |
+| 17 | Prérequis non-dict (liste) | `prerequis=["épée", "bouclier"]`<br>`hero=HeroTest()`<br>`affinites={}` | **Exception levée :**<br>`PrerequisInvalideError("...dictionnaire")` |
+| 18 | Hero sans inventaire | `prerequis={"objet": "épée"}`<br>`hero=HeroSansInventaire()`<br>`affinites={}` | **Retour :**<br>`False`<br>(gestion d'erreur) |
+| 19 | Hero sans caracteristiques | `prerequis={"caracteristique": "force", "valeur_min": 10}`<br>`hero=HeroSansCarac()`<br>`affinites={}` | **Retour :**<br>`False`<br>(gestion d'erreur) |
 
 ---
 
