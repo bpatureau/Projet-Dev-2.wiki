@@ -30,8 +30,8 @@ J'ai assiste au brainstorming pour la structure se l'uml en salle vocale avec le
 *Principes orienté-objet : définir, instancier et utiliser.*
 
 
-class Inventaire:
 
+class Inventaire:
     def __init__(self):
 
         self._argent = 0
