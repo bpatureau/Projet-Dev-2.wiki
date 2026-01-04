@@ -13,14 +13,7 @@
 
 *Quelles parties du cahier des charges avez-vous rédigées ?*  
 
-on a collaborer
-
-*Les avez-vous relues, complétées et corrigées ?*  
-oui
-
-*(Contenu et qualité suffisants.)*
-
-oui
+le cahier des charges a été crée lors d'une réunion durant lesquelles chacun à partager ses idées.
 
 ---
 
@@ -30,9 +23,9 @@ oui
 
 *À quelles parties du diagramme de classes avez-vous collaboré ?*  
 
-oui
+Nous avons également créé le diagramme UML durant des réunions collaboratives pour réunir les idées de chacun
 
-*(Contenu et qualité suffisants.)*
+<img width="721" height="520" alt="image" src="https://github.com/user-attachments/assets/7f4baa76-c206-4dea-9509-f2cafa425a9a" />
 
 ---
 
@@ -73,8 +66,40 @@ ligne 14(expressions régulières),28(filtres et maps),29(fonctions lambda)
 ### 8. Séance 3 — Spécifications et tests unitaires
 
 pre/post:
+Fonction 1 : ajouter_pnj
+```
+Pre:
+nom_pnj doit être une chaîne non vide
+nom_pnj doit contenir uniquement des lettres (A-Z / a-z)
+affinite_initiale doit être un entier (idéalement entre 0 et 100)
+Post:
+Si le nom est valide :
+nom_pnj est ajouté à self.pnj
+Son affinité est bornée entre 0 et 100
+Si le nom est invalide :
+Aucun PNJ n’est ajouté
+Un message d’erreur est affiché
+```
+Fonction 2 : faire_choix
+```
+Pre:
+self.node_courant n’est pas None
+choix_index est un entier valide
+Le node courant possède des propositions disponibles
+Le héros et les PNJ existent
+Post:
+Si le choix est valide :
+La conséquence du choix est retournée
+Le node courant peut changer
+L’aventure peut se terminer :
+win = True si victoire
+lose = True si défaite
+Si le choix est invalide :
+Aucun changement d’état
+Un message d’erreur est retourné
+```
 
-
+***
 test :
 [*→ lien du commit.*](https://github.com/bpatureau/Projet-Dev-2/commit/c9a23e3ed82ebe83029d41b6dca8528b5b163e9b)
 
@@ -84,16 +109,13 @@ test :
 
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
-- *en pratique*  
-- *dans l’organisation*
+- creation de la classe aventure
+- aide lor du brainstorming du diagramme
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
-- *format de noms de commits*  
-- *nombre de commits*  
-- *utilisation de branches*  
-- *autres éléments pertinents*
-
+bien qu'il y a un manque de commit de ma part dans ce projet. les commits que j'ai fais utilise un nom descriptif.
+j'ai aussi travailler dans une branche personnelle. bien que j'ai oublier de faire des merges.
 ---
 
 ## Bonus
@@ -121,4 +143,4 @@ test :
 
 ---
 
-*Dernière mise à jour : 13/11/2025*
+*Dernière mise à jour : 25/12/2025*
